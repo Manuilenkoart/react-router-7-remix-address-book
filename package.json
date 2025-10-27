@@ -1,5 +1,6 @@
 {
   "name": "react-router-7-remix-address-book",
+  "homepage": "https://manuilenkoart.github.io/react-router-7-remix-address-book/",
   "private": true,
   "type": "module",
   "scripts": {
@@ -28,6 +29,9 @@
     "@types/react": "^19.0.1",
     "@types/react-dom": "^19.0.1",
     "cross-env": "^7.0.3",
+    "postcss-load-config": "^6.0.1",
+    "postcss-plugin": "^1.0.0",
+    "sugarss": "^5.0.1",
     "typescript": "^5.7.2",
     "vite": "^5.4.11"
   },
